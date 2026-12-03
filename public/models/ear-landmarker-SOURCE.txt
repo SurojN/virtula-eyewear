@@ -1,0 +1,10 @@
+Model: EarLandmarker_web.onnx
+Upstream: https://github.com/shameem4/Ear_Landmarker
+Pinned commit: 1c3dfdb1a71897c098966a9cf4d808119a7b52b7
+Upstream file: docs/EarLandmarker_web.onnx
+License and model provenance disclosure: ear-landmarker-LICENSE.txt and ear-landmarker-NOTICE.txt
+
+The model returns 55 two-dimensional ear landmarks. Points 0–19 trace the
+outer helix, 20–34 the inner helix, 35–49 the concha border, and 50–54 the
+superior crus. The try-on uses the mean of outer-helix points 0–3 as the
+temple-arm contact target.
